@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/dataset.csv
+data/dataset_clean.csv
+data/spotify.csv
+.env
